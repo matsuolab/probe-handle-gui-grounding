@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.ruff_cache/
+.mypy_cache/
+
+# datasets, model outputs and adapters (never committed)
+/data/
+/results/
+/adapters/
+*.log
+.DS_Store

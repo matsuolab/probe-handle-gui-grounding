@@ -1,0 +1,56 @@
+The Probe Is Not the Handle: code
+Copyright (c) 2026 Yuya Imai
+
+The code of this repository is released under the MIT license (file LICENSE), with
+the exceptions and attributions below.
+
+1. UI-TARS grounding prompt template
+
+   The prompt string GROUNDING_TEMPLATE in
+   scripts/collection/collect_pilot_uitars.py and the "uitars" prompt in
+   src/probe_handle/screenspot_pro.py reproduce the GROUNDING_DOUBAO template of
+   UI-TARS (codes/ui_tars/prompt.py in https://github.com/bytedance/UI-TARS):
+
+       Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
+       SPDX-License-Identifier: Apache-2.0
+
+   That template is used under the Apache License, Version 2.0, reproduced in
+   licenses/Apache-2.0.txt. The template text is unchanged; it is stored here as
+   Python string literals with an "{instruction}" placeholder.
+
+2. Holo1.5 localization prompt
+
+   The "holo_json" prompt in src/probe_handle/screenspot_pro.py and the "json"
+   prompt in scripts/collection/collect_pilot_pixel_coords.py reproduce the
+   localization prompt of the Holo1.5 quickstart notebook
+   (holo1_5/holo_1_5_quickstart.ipynb in https://github.com/hcompai/hai-cookbook),
+   Copyright 2025 H Company, used under the Apache License, Version 2.0
+   (licenses/Apache-2.0.txt). The prompt wording is unchanged; the JSON schema of
+   ClickAbsoluteAction, which the notebook inserts from a pydantic model, is written
+   out here as a JSON string.
+
+3. Molmo2 output parsers
+
+   The regular expressions MOLMO2_COORDS_RE, MOLMO2_FRAME_RE and MOLMO2_TRIPLE_RE in
+   src/probe_handle/model_registry.py are adapted from the usage example in the
+   model card of allenai/Molmo2-O-7B (Apache License, Version 2.0;
+   licenses/Apache-2.0.txt).
+
+4. OS-Atlas query sentence
+
+   The query sentence "In this UI screenshot, what is the position of the element
+   corresponding to the command ... (with bbox)?" follows the usage example in the
+   model card of OS-Copilot/OS-Atlas-Base-7B
+   (https://github.com/OS-Copilot/OS-Atlas; Apache License, Version 2.0;
+   licenses/Apache-2.0.txt).
+
+5. AgentNet task identifiers
+
+   The files in sample_ids/ list task_id values of the Ubuntu subset
+   (agentnet_ubuntu_5k.jsonl) of the AgentNet dataset
+   (https://huggingface.co/datasets/xlangai/AgentNet; MIT License,
+   Copyright (c) 2025 The OpenCUA Authors).
+   Reference: Wang et al., "OpenCUA: Open Foundations for Computer-Use Agents",
+   arXiv:2508.09123.
+
+Datasets and model checkpoints keep their own licenses.

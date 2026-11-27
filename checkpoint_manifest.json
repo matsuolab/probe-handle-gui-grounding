@@ -1,0 +1,47 @@
+{
+  "description": "Hugging Face repository and revision of every checkpoint used in the paper. The scripts load models by repository id without a revision argument; `revision_status` states what supports each listed revision.",
+  "checkpoints": {
+    "Qwen/Qwen2.5-VL-7B-Instruct": {
+      "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "license": "Apache-2.0",
+      "num_layers": 28,
+      "hidden_size": 3584,
+      "used_for": "main analysis on AgentNet and ScreenSpot-Pro; head-level analyses; LoRA comparison",
+      "revision_status": "pinned in code for the weight-shard read in scripts/heads/head_write_scores.py and scripts/heads/head_output_patching.py; unconfirmed for model loads"
+    },
+    "Qwen/Qwen2.5-VL-3B-Instruct": {
+      "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "license": "Qwen Research License (non-commercial research or evaluation only)",
+      "num_layers": 36,
+      "hidden_size": 2048,
+      "used_for": "replication of the AgentNet analyses",
+      "revision_status": "unconfirmed: main branch as recorded after the runs"
+    },
+    "OS-Copilot/OS-Atlas-Base-7B": {
+      "revision": "7ed87a4f5904cb3cd0c7ce673ea62656256e7b07",
+      "license": "Apache-2.0",
+      "num_layers": 28,
+      "hidden_size": 3584,
+      "used_for": "replication of the AgentNet analyses; ScreenSpot-Pro",
+      "revision_status": "unconfirmed: main branch as recorded after the runs"
+    },
+    "allenai/Molmo2-O-7B": {
+      "revision": "784410650d12be9bc086118fdefa32d2c3bced86",
+      "license": "Apache-2.0",
+      "used_for": "cross-lineage replication on AgentNet",
+      "revision_status": "recorded by the 200-task pilot run; unconfirmed for the 1,000-task runs"
+    },
+    "ByteDance-Seed/UI-TARS-1.5-7B": {
+      "revision": "683d002dd99d8f95104d31e70391a39348857f4e",
+      "license": "Apache-2.0",
+      "used_for": "generation-versus-probe gap (ScreenSpot-Pro; AgentNet 200-task pilot)",
+      "revision_status": "unconfirmed: main branch as recorded after the runs"
+    },
+    "Hcompany/Holo1.5-7B": {
+      "revision": "a1019821ea078820dc284e90214a397faceab2bf",
+      "license": "Apache-2.0",
+      "used_for": "generation-versus-probe gap (ScreenSpot-Pro; AgentNet 200-task pilot)",
+      "revision_status": "unconfirmed: main branch as recorded after the runs"
+    }
+  }
+}
